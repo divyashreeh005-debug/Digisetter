@@ -1,0 +1,47 @@
+cd path/to/exam-paper-setter
+venv\Scripts\activate
+python manage.py runserver
+
+
+🧠 Small UX Ideas
+After login in Streamlit, show a sidebar with:
+
+➕ Insert Question
+
+📂 Upload PDF/DOCX
+
+📜 Extracted Text Viewer
+
+🧠 Select Questions from Extracted Text
+
+📝 Generate Exam Paper
+
+🚪 Logout
+
+gemini api key =AIzaSyCRAwTYoJIYAoZ5OD5EvK8Z6DGUPcnXveU
+
+
+🧩 Future Ideas
+Tagging questions with Bloom's Taxonomy or learning outcomes
+
+Add MCQ support with options + answer in selection UI
+
+Add analytics: most-used topics, difficulty distribution
+
+Rate questions or mark as "reviewed"
+
+
+
+Next steps might be adding pagination, tighter validation serializers, or a frontend to interact with these endpoints. Let me know where you’d like to go from here!
+
+
+
+now i need these features Tagging questions with Bloom's Taxonomy or learning outcomes
+ i need it to generate the 2 mrks 5 mrks 10mrks based on difficulty which should support all the generate questions with sylubus and promt generation of questions also 
+Add MCQ support with options + answer in selection supports UI  i dont need 5 or 10 mrks questions for this i oly need mcq for 1 mrks based on sylubus and modules selection 
+ how to email this PDF to the user too
+ 
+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   == divya second acc  question (exhuast)
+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   === project acc kushimcq and question (exhuast)
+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  === projectdigi mcq
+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   === divya main acc  mcq(6th of 1 20 pm)
