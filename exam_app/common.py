@@ -30,12 +30,7 @@ def classify_bloom_level(question_text):
         return "Understand"
 
 # Parse MCQ responses
-def parse_mcq_response(response_text):
-    try:
-        data = json.loads(response_text)
-        return data if isinstance(data, list) else []
-    except Exception:
-        return []
+
 
 def clean_and_parse_json(text):
     try:
