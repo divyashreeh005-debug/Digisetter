@@ -1,5 +1,5 @@
 # exam_app/admin.py
-
+#demo check for testing 
 from django.contrib import admin
 from .models import GeneratedQuestion, GPTQuestions, PrintedPaper
 
